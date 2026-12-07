@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3.5 DOM Manipulation</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        padding: 20px;
+      }
+      .box {
+        margin: 10px 0;
+        color: white;
+      }
+      .active {
+        border: 3px solid gold;
+      }
+      .hidden {
+        display: none;
+      }
+      .dark-mode {
+        background-color: #222;
+      }
+      .card {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin: 5px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header id="navbar">
+      <h1 id="main-title">Hello World</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+      </nav>
+    </header>
+
+    <main class="content">
+      <p>Original content</p>
+    </main>
+
+    <div class="box hidden">I am a box</div>
+    <p class="outdated">I am an old paragraph</p>
+
+    <button id="myButton">Click me</button>
+
+    <form id="email-form">
+      <input type="email" id="email" placeholder="Your email" />
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="cards">
+      <div class="card">
+        Card 1 <button class="card-button" data-id="1">Open</button>
+      </div>
+      <div class="card">
+        Card 2 <button class="card-button" data-id="2">Open</button>
+      </div>
+      <div class="card">
+        Card 3 <button class="card-button" data-id="3">Open</button>
+      </div>
+    </div>
+
+    <button class="delete-btn" data-id="42" data-name="Alice">Delete</button>
+
+    <script src="notes.js"></script>
+  </body>
+</html>

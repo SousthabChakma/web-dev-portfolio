@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic List</title>
+  </head>
+  <body>
+    <h1>Shopping List</h1>
+    <form id="item-form">
+      <input type="text" id="item-input" placeholder="Add item..." required />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="item-list"></ul>
+
+    <script>
+      const form = document.querySelector("#item-form");
+      const input = document.querySelector("#item-input");
+      const list = document.querySelector("#item-list");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const li = document.createElement("li");
+        li.textContent = input.value;
+
+        const deleteBtn = document.createElement("button");
+        deleteBtn.textContent = "X";
+        deleteBtn.addEventListener("click", () => li.remove());
+
+        li.appendChild(deleteBtn);
+        list.appendChild(li);
+        input.value = "";
+        input.focus();
+      });
+    </script>
+  </body>
+</html>
