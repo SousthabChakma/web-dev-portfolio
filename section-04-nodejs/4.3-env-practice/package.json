@@ -1,0 +1,12 @@
+{
+  "name": "4.3-env-practice",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --env-file=.env --watch index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0"
+  }
+}
